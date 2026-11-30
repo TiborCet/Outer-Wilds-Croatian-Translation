@@ -5,7 +5,7 @@ Adds Croatian translation to Outer Wilds.
 ## Installation
 
 1. Install [OWML](https://outerwildsmods.com/).
-2. Put this mod's folder in your OWML Mods directory (or install it through the Mod Manager).
+2. Put this mod's folder in your OWML Mods directory (or install it through the Mod Manager (Coming soon)).
 3. Launch the game and set the language to "Hrvatski" in the options.
 
 ## Note
