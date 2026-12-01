@@ -2121,7 +2121,7 @@
   </entry>
   <entry>
     <key>FoundSomething6Must have been from the time Hornfels sent me to check on the deep space satellite. They thought Ol’ Spacey might be malfunctioning, but I couldn’t find a single thing wrong with it.</key>
-    <value>Mora da je od onda kada me Hornfels poslao da provjerim duboko-svemirski satelit. Mislio ja da je Stari Satlitko možda u kvaru, ali nisam mogao pronaći ništa pokvareno na njemu.</value>
+    <value>Mora da je od onda kada me Hornfels poslao da provjerim duboko-svemirski satelit. Mislio ja da je Stari Satelitko možda u kvaru, ali nisam mogao pronaći ništa pokvareno na njemu.</value>
   </entry>
   <entry>
     <key>FoundSomething6Which is probably how it got a shot of my beautiful be-helmeted face, come to think of it.</key>
@@ -2173,11 +2173,11 @@
   </entry>
   <entry>
     <key>FoundSomething6cIn case you were hit especially hard, don’t forget that you can jump into your ship and use your solar system map to lock on to any astral body. It’s the easiest way to visit Ol’ Spacey, too.</key>
-    <value>U slučaju da te posebno teško opalilo, nemoj zaboraviz da možeš uskočit u svoj brod i upotrijebiti kartu solarnog sustava da se zaključaš za bilo koje astralno tijelo. To je također i najlakši način da posjetiš i Starog Satelitka.</value>
+    <value>U slučaju da te posebno teško opalilo, nemoj zaboravit da možeš uskočit u svoj brod i upotrijebiti kartu solarnog sustava da odabereš bilo koje astralno tijelo. To je također i najlakši način da posjetiš Starog Satelitka.</value>
   </entry>
   <entry>
     <key>FoundSomethingExitNo worries. Feel free to let me know when you do find something cool, though. You know where to find me.</key>
-    <value>Bez brige. No, slobodno mi javi kad nađeš nešto kul. Znaš gdje me možeš naći.</value>
+    <value>Bez brige. Slobodno mi se javi i reci mi kad pronađeš nešto kul. Znaš gdje me možeš naći.</value>
   </entry>
   <entry>
     <key>Gabbro3T_1I was hoping you’d be back - something &lt;i&gt;really&lt;/i&gt; weird is going on.</key>
@@ -11477,7 +11477,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelA slide reel that shows the origin of the Stranger and its inhabitants.</key>
-      <value>Kolut s dijapozitivima koji prikazuje porijeklo Stranca i njegovih stanovnika.</value>
+      <value>Kolut s slajdovima koji prikazuje porijeklo Stranca i njegovih stanovnika.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelSeveral slides have been burned and cannot be viewed.</key>
@@ -11485,7 +11485,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning Room</key>
-      <value>Soba za Paljenje Slajdova</value>
+      <value>Palionica Slajdova</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Secret Location</key>
@@ -11497,11 +11497,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning RoomA room full of burned slide reels piled next to a strange device.</key>
-      <value>Soba puna izgorjelih rola za slajdove naslaganih pokraj čudnog uređaja.</value>
+      <value>Soba puna izgorjelih koluta slajdova naslaganih pokraj čudnog uređaja.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning RoomI found a hidden slide reel that shows a container marked with a glowing symbol being handed to a shadowy figure. The figure follows a procession of green lights through a forest to a candlelit building, where they carry the container into a secret passage behind a roaring fireplace.</key>
-      <value>Pronašao sam skriveni kolut s dijapozitivima koji prikazuje spremnik označen svjetlećim simbolom koji se predaje sjenovitoj figuri. Figura prati povorku zelenih svjetala kroz šumu do zgrade osvijetljene svijećama, gdje nose spremnik kroz tajni prolaz iza užarenog kamina.</value>
+      <value>Pronašao sam skriveni kolut s slajdovima koji prikazuje spremnik označen svjetlećim simbolom koji se predaje sjenovitoj figuri. Figura prati povorku zelenih svjetala kroz šumu do zgrade osvijetljene svijećama, gdje nose spremnik kroz tajni prolaz iza užarenog kamina.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Cinder Isles</key>
@@ -11509,15 +11509,15 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Cinder IslesA pair of small rocky islands connected by a village of stilt houses.</key>
-      <value>Par malih stjenovitih otoka povezanih selom kuća na stupovima.</value>
+      <value>Par malih stjenovitih otoka, povezanih selom sojenica.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Cinder IslesI found a large metal symbol inside a burned-out building that closely resembles the Nomai symbol for the Eye of the universe.</key>
-      <value>Pronašao sam veliki metalni simbol unutar izgorjele zgrade koji vrlo podsjeća na Nomaijski simbol za Oko Svemira.</value>
+      <value>Pronašao sam veliki metalni simbol unutar izgorjele građevine koji je vrlo sličan Nomaijskom simbolu za Oko Svemira.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Cinder IslesI found a large metal symbol for the Eye of the universe inside a burned-out building.</key>
-      <value>Pronašao sam veliki metalni simbol za Oko Svemira unutar izgorjele zgrade.</value>
+      <value>Pronašao sam veliki metalni simbol koji predstavlja Oko Svemira unutar izgorjele zgrade.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelA slide reel that shows the Stranger's inhabitants analyzing an anomaly that closely resembles the Nomai symbol for the Eye of the universe.</key>
@@ -11525,11 +11525,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelA slide reel that shows the Stranger's inhabitants analyzing the Eye of the universe.</key>
-      <value>Kolut s dijapozitivima koji prikazuje stanovnike Stranca kako analiziraju Oko Svemira.</value>
+      <value>Kolut s slajdovima koji prikazuje stanovnike Stranca koji analiziraju Oko Svemira.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning RoomI found a hidden slide reel that shows a container marked with a glowing symbol being handed to a shadowy figure. The lights are extinguished, and the figure carries the container down into a dark well.</key>
-      <value>Pronašao sam skriveni kolut s dijapozitivima koji prikazuje spremnik označen svjetlećim simbolom koji se predaje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik u mračni bunar.</value>
+      <value>Pronašao sam skriveni kolut s slajdovima koji prikazuje spremnik označen svjetlećim simbolom, koji se predaje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik dolje u mračni bunar.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Island Tower</key>
@@ -11541,15 +11541,15 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Island TowerI found a projection that reveals a cave entrance at the base of a rocky island with a tall tower.</key>
-      <value>Pronašao sam projekciju koja otkriva ulaz u špilju u podnožju stjenovitog otoka s visokim tornjem.</value>
+      <value>Pronašao sam projekciju koja otkriva ulaz u špilju negdje pri dnu stjenovitog otoka s visokim tornjem.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Island TowerA tower that sits atop one of the Cinder Isles. The upper floors can only be reached from a second entrance at the back of the tower.</key>
-      <value>Kula koja se nalazi na vrhu jednog od otoka. Do gornjih katova se može doći samo s drugog ulaza sa stražnje strane tornja.</value>
+      <value>Toranj koji se nalazi na vrhu jednog od otoka. Do gornjih katova se može doći samo s sporednog ulaza sa stražnje strane tornja.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Island TowerI found a slide reel that shows the Stranger's inhabitants opening a secret passage in a round room filled with lanterns and murals. The inhabitants are shown filing into three of these rooms throughout the Stranger.</key>
-      <value>Pronašao sam kolut dijapozitiva koji prikazuje stanovnike Stranca kako otvaraju tajni prolaz u okrugloj prostoriji punoj lampiona i murala. Stanovnici su prikazani kako ulaze u tri od ovih soba negdje na Strancu.</value>
+      <value>Pronašao sam kolut slajdova koji prikazuje stanovnike Stranca. Oni otvaraju tajni prolaz u okrugloj prostoriji punoj lampiona i murala. Stanovnici su prikazani kako ulaze u tri ovakvih soba negdje na Strancu.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Symbol Room</key>
@@ -11565,11 +11565,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Symbol RoomThe passage lead to three wooden containers, each marked with a glowing vault seal.</key>
-      <value>Prolaz je vodio do tri drvena spremnika, svaki označen sa simbolom trezorskih pečata.</value>
+      <value>Prolaz je vodio do tri drvena spremnika, svaki označen sa simbolom trezorskog pečata.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Symbol RoomA secret room filled with wooden containers marked with different symbols.</key>
-      <value>Tajemne pomieszczenie z drewnianymi pojemnikami oznaczonymi różnymi symbolami.</value>
+      <value>Tajna prostorija u kojoj se nalaze drveni spremnici označeni različitim simbolima.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Symbol RoomThree of the containers are marked with glowing vault seals, but their contents have been burned away.</key>
@@ -11577,7 +11577,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Symbol RoomI opened the container marked with the symbol of a burning slide reel and found a vertical sequence of symbols inside.</key>
-      <value>Otvorio sam spremnik označen simbolom gorućeg koluta za dijapozitive i unutra sam pronašao okomiti niz simbola.</value>
+      <value>Otvorio sam spremnik označen simbolom gorućeg koluta slajdova. Unutra sam pronašao okomiti niz simbola.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Hidden Gorge</key>
@@ -11585,15 +11585,15 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Hidden GorgeA narrow gorge along the rightmost branch of the river. There are dwellings built into both cliff faces high above.</key>
-      <value>Uzak klanac uz krajnju desnu granu rijeke. Postoje nastambe ugrađene u obje litice visoko iznad vode.</value>
+      <value>Uski klanac koji se proteže uz krajnju desnu granu rijeke. Postoje nastambe ugrađene u obje litice visoko iznad vode.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning RoomI found a hidden slide reel that shows a container marked with a glowing symbol being handed to a shadowy figure. The lights are extinguished, and the figure carries the container into a secret passage behind a mural of a large tree.</key>
-      <value>Pronašao sam skriveni kolut s dijapozitivima koji prikazuje spremnik označen svjetlećim simbolom koji se predaje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik u tajni prolaz iza murala velikog stabla.</value>
+      <value>Pronašao sam skriveni kolut s slajdovima koji prikazuje spremnik označen svjetlećim simbolom, koji se predaje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik kroz tajni prolaz iza murala velikog stabla.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelA slide reel that shows the Stranger's inhabitants congregating around a strange green fire.</key>
-      <value>Kolut sa slajdovima koji prikazuje stanovnike Stranca kako se okupljaju oko čudne zelene vatre.</value>
+      <value>Kolut sa slajdovima koji prikazuje stanovnike Stranca koji se okupljaju oko čudne zelene vatre.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Damaged Laboratory</key>
@@ -11601,23 +11601,23 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Hull Breach</key>
-      <value>Proboj u Trupu</value>
+      <value>Proboj Trupa</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Damaged LaboratoryI found a slide reel in the Hidden Gorge that shows an explosion blowing a hole in the side of the Stranger.</key>
-      <value>Pronašao sam kolut za slajdove u Skrivenom Klancu koji prikazuje eksploziju koja stvara rupu na strani Stranca</value>
+      <value>Pronašao sam kolut za slajdove u Skrivenom Klancu koji prikazuje eksploziju koja stvara rupu na jednoj strani Stranca</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Damaged LaboratoryA laboratory with three test chambers. The second chamber is badly damaged and can be entered through a hull breach in the side of the Stranger.</key>
-      <value>Laboratorij s tri komore za testiranje. Druga je komora teško oštećena i u nju se može ući kroz proboj trupa na boku Stranca.</value>
+      <value>Laboratorij s tri komore za testiranje. Druga je komora teško oštećena i u nju se može ući kroz proboj trupa na jednoj strani Stranca.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Damaged LaboratoryI saw a vision-like recording of someone picking up an artifact and going to sleep in front of a green fire. The rest of the vision was distorted and difficult to make out, but a flame seemed to appear inside the artifact.</key>
-      <value>Vidio sam snimku nalik viziji na kojoj netko uzima artefakt i odlazi spavati ispred zelene vatre. Ostatak vizije bio je iskrivljen i teško ga je razabrati, ali činilo se da se unutar artefakta pojavljuje plamen.</value>
+      <value>Vidio sam snimku nalik viziji na kojoj netko uzima artefakt i odlazi spavati ispred zelene vatre. Ostatak vizije bio je iskrivljen i teško ga je bilo razabrati, ali činilo se kao da se unutar artefakta pojavljuje plamen.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Damaged LaboratoryI found a slide reel that shows three experiments conducted with three different artifacts. The third experiment appears to have been a success.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji prikazuje tri eksperimenta provedena s tri različita artefakta. Čini se da je treći eksperiment bio uspješan.</value>
+      <value>Pronašao sam kolut s slajdovima koji prikazuje tri eksperimenta provedena s tri različita artefakta. Čini se da je treći eksperiment bio uspješan.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Abandoned Temple</key>
@@ -11629,11 +11629,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Abandoned TempleI saw a building marked with a unique symbol recessed into one of the canyon walls, but the bridge that used to lead to it has rotted away.</key>
-      <value>Vidio sam zgradu označenu jedinstvenim simbolom uvučenu u jedan od zidova kanjona, ali most koji je vodio do nje je istrunuo.</value>
+      <value>Vidio sam zgradu označenu jedinstvenim simbolom uvučenu u jedan od zidova kanjona, ali most koji je vodio do nje odavno je istrunuo.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Abandoned TempleAn abandoned temple marked with the symbol of a burning slide reel. It can be accessed from a passage in the Hidden Gorge.</key>
-      <value>Napušteni hram označen simbolom gorućeg dijapozitiva. Može mu se pristupiti iz prolaza u Skrivenom Klancu.</value>
+      <value>Napušteni hram označen simbolom gorućeg koluta slajdova. Može mu se pristupiti iz prolaza u Skrivenom Klancu.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Abandoned TempleThere is an interface upstairs that can be used to line up symbols in a vertical sequence.</key>
@@ -11645,11 +11645,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Abandoned TempleI found a slide reel that shows the Stranger's inhabitants removing all of the slide reels from their shelves, scanning each reel with a device, and incinerating specific slides as well as entire reels.</key>
-      <value>Pronašao sam kolut dijapozitiva koji pokazuje kako stanovnici Stranca uklanjaju sve kolute dijapozitiva sa svojih polica, skeniraju svaki kolut uređajem i spaljuju određene slajdove kao i čitave kolute.</value>
+      <value>Pronašao sam kolut slajdova koji pokazuje kako stanovnici Stranca uklanjaju sve kolute slajdova sa svojih polica, skeniraju svaki kolut nekim uređajem i spaljuju određene slajdove kao i čitave kolute.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Map Projection 1</key>
-      <value>Projekcijska Mapa 1</value>
+      <value>Projekcija 1</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Map Projection 1A projection that seems to reveal a secret location somewhere within the Stranger.</key>
@@ -11657,7 +11657,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Map Projection 2</key>
-      <value>Projekcijska Mapa 2</value>
+      <value>Projekcija 2</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Map Projection 2A projection that seems to reveal a secret location somewhere within the Stranger.</key>
@@ -11665,7 +11665,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Map Projection 3</key>
-      <value>Projekcijska Mapa 3</value>
+      <value>Projekcija 3</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Map Projection 3A projection that seems to reveal a secret location somewhere within the Stranger.</key>
@@ -11681,7 +11681,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>ReservoirI found a room with a burned control interface and a projection that seems to indicate a broken connection between the Stranger and another craft.</key>
-      <value>Pronašao sam sobu sa spaljenim kontrolnim sučeljem i projekcijom koja izgleda kao da ukazuje na prekinutu vezu između Stranca i nečeg drugog.</value>
+      <value>Pronašao sam sobu sa spaljenim kontrolnim sučeljem i projekcijom koja izgleda kao da ukazuje na prekinutu vezu između Stranca i nečeg drugog u svemiru.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>ReservoirI found a projection showing the Stranger's current trajectory and the sun's predicted supernova radius.</key>
@@ -11689,11 +11689,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelA slide reel that shows a strange vault being encased in a large metal structure and lowered underwater.</key>
-      <value>Kolut s dijapozitivom koji prikazuje neobičan trezor zatvoren u veliku metalnu strukturu i spušten pod vodu.</value>
+      <value>Kolut s slajdovima koji prikazuje neobičan trezor zatvoren u veliku metalnu strukturu i spušten pod vodu.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Burned Slide ReelNearly all of the slides have been burned and cannot be viewed.</key>
-      <value>Gotovo svi dijapozitivi su spaljeni i ne mogu se vidjeti.</value>
+      <value>Gotovo svi slajdovi su spaljeni i ne mogu se vidjeti.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Submerged Structure</key>
@@ -11701,7 +11701,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Submerged StructureAccording to a slide reel, a strange vault was encased in a large metal structure and lowered underwater.</key>
-      <value>Sudeći po kolutu dijapozitiva, neobičan trezor bio je zatvoren u veliku metalnu strukturu i spušten pod vodu.</value>
+      <value>Sudeći po kolutu slajdova, neobičan trezor bio je zatvoren u veliku metalnu strukturu i spušten pod vodu.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Hollow Structure</key>
@@ -11709,7 +11709,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Submerged StructureI found a diagram of a hollow metal structure suspended by chains. There is a round hole underneath that appears to be the only entrance.</key>
-      <value>Pronašao sam dijagram šuplje metalne strukture obješene lancima. Ispod je okrugla šupljina koja se čini kao da je jedini ulaz.</value>
+      <value>Pronašao sam dijagram šuplje metalne strukture obješene lancima. Ispod strukture je okrugla šupljina koja se čini kao da je jedini ulaz.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Submerged StructureA large metal structure suspended by chains. It can be entered by swimming from below.</key>
@@ -11733,7 +11733,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Subterranean LakeI looked through a peephole in the side of a large metal structure suspended by chains like the one in the Reservoir. Inside is another green fire and a staircase leading farther below.</key>
-      <value>Pogledao sam kroz špijunku na bočnoj strani velike metalne konstrukcije obješene lancima poput one u Rezervoaru. Unutra je još jedna zelena vatra i stubište koje vodi dolje.</value>
+      <value>Pogledao sam kroz špijunku na bočnoj strani velike metalne konstrukcije obješene lancima, poput one u Rezervoaru. Unutra je još jedna zelena vatra i stubište koje vodi dolje.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Vault Room Fire</key>
@@ -11741,11 +11741,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Subterranean LakeI saw a vision-like recording of two figures taking artifacts into a large metal structure suspended by chains and going to sleep at the green fire in front of the sealed vault. Upon waking up with lit artifacts, the two figures picked up the vault and carried it down a staircase to somewhere farther below.</key>
-      <value>Vidio sam snimku u obliku vizije koja prikayuje dvije osobe koje unose artefakte u veliku metalnu konstrukciju obješenu lancima i odlaze spavati uz zelenu vatru ispred zapečaćenog trezora. Nakon što su se probudili s osvijetljenim artefaktima, dvije figure podigle su trezor i odnijele ga niz stepenice dublje pod zemlju.</value>
+      <value>Vidio sam viziju koja prikazuje dvije osobe koje unose artefakte u veliku metalnu konstrukciju obješenu lancima. Zatim odlaze spavati uz zelenu vatru ispred zapečaćenog trezora. Nakon što su se probudili s vatrom u artefaktima, dvije figure podigle su trezor i odnijele ga niz stepenice, negdje dublje ispod.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Subterranean LakeI saw a vision-like recording of two figures taking artifacts into a large metal structure suspended by chains and going to sleep at the green fire in front of the sealed vault. Upon waking up with lit artifacts, the two figures picked up the vault and carried it down a staircase and out of sight.</key>
-      <value>Vidio sam snimku u obliku vizije koja prikayuje dvije osobe koje unose artefakte u veliku metalnu konstrukciju obješenu lancima i odlaze spavati uz zelenu vatru ispred zapečaćenog trezora. Nakon što su se probudili s osvijetljenim artefaktima, dvije figure podigle su trezor i odnijele ga niz stepenice i nestale iz vida.</value>
+      <value>Vidio sam viziju koja prikazuje dvije osobe koje unose artefakte u veliku metalnu konstrukciju obješenu lancima. Zatim odlaze spavati uz zelenu vatru ispred zapečaćenog trezora. Nakon što su se probudili s vatrom u artefaktima, dvije figure podigle su trezor i odnijele ga niz stepenice i nestale iz vida.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Subterranean LakeI discovered a vast subterranean lake beneath the submerged structure. The sealed vault is resting on the shore of the lake. There are three interfaces, each marked with one of the three symbols from the vault.</key>
@@ -11753,7 +11753,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Subterranean LakeI rotated the mechanism in front of the vault, causing it to strain against the chains holding it shut. Moments later rays of green light spilled out of the vault.</key>
-      <value>Rotirao sam mehanizam ispred trezora, uzrokujući da se napregne oko lanaca koji su ga držali zatvorenim. Nekoliko trenutaka kasnije zrake zelene svjetlosti prosule su se iz trezora.</value>
+      <value>Rotirao sam mehanizam ispred trezora, uzrokujući da se napregne o lanac koji ga je držao zatvorenim. Nekoliko trenutaka kasnije, zrake zelene svjetlosti prosule su se iz trezora.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed Vault</key>
@@ -11761,19 +11761,19 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultI found a strange vault wrapped in chains and marked with three glowing symbols.</key>
-      <value>Pronašao sam neobičan trezor umotan u lance i označen s tri svjetleća simbola.</value>
+      <value>Pronašao sam neobičan trezor omotan lancima i označen s tri svjetleća simbola.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultA slide reel from the River Lowlands showed a strange vault being closed and sealed with chains and a glowing symbol.</key>
-      <value>Kolut dijapozitiva iz Riječnih Nizina pokazao je neobičan trezor zatvoren i zapečaćen lancima i svjetlećim simbolom.</value>
+      <value>Kolut slajdova iz Riječnih Nizina pokazao je neobičan trezor, zatvoren i zapečaćen lancima i svjetlećim simbolom.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultA slide reel from the Cinder Isles showed a glowing symbol and chains appear around a strange vault.</key>
-      <value>Kolut dijapozitiva iz Žarnog Otočja pokazao je svjetleći simbol i lance kako se pojavljuju oko čudnog trezora.</value>
+      <value>Kolut slajdova iz Žarnog Otočja pokazao je svjetleći simbol i lance kako se pojavljuju oko čudnog trezora.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultA slide reel from the Hidden Gorge showed a glowing symbol and chains appear around a strange vault.</key>
-      <value>Kolut dijapozitiva iz Skrivenog Klanca pokazao je svjetleći simbol i lance kako se pojavljuju oko čudnog trezora.</value>
+      <value>Kolut slajdova iz Skrivenog Klanca pokazao je svjetleći simbol i lance kako se pojavljuju oko čudnog trezora.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultI met one of the Stranger's inhabitants who was imprisoned within the vault!</key>
@@ -11801,7 +11801,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Shrouded WoodlandsA dense forest along the banks of a river.</key>
-      <value>Gusta šuma uz obalu rijeke.</value>
+      <value>Gusta šuma koja se pruža uz obalu rijeke.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Shrouded WoodlandsI heard music coming from a candlelit building across the water.</key>
@@ -11821,11 +11821,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a hidden slide reel that shows a container marked with a glowing symbol being handed to a shadowy figure. The figure follows a procession of lights through a forest to a candlelit building, where they carry the container into a secret passage behind a roaring fireplace.</key>
-      <value>Pronašao sam skriveni kolut s dijapozitivima koji prikazuje spremnik označen svjetlećim simbolom koji se predaje sjenovitoj figuri. Figura prati povorku svjetala kroz šumu do zgrade osvijetljene svijećama, gdje nosi spremnik kroz tajni prolaz iza užarenog kamina.</value>
+      <value>Pronašao sam skriveni kolut s slajdovima koji prikazuje spremnik označen svjetlećim simbolom, koji se predaje sjenovitoj figuri. Figura prati povorku svjetala kroz šumu do zgrade osvijetljene svijećama, gdje nosi spremnik kroz tajni prolaz iza gorućeg kamina.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveA library full of intact slide reels hidden deep underground.</key>
-      <value>Knjižnica puna netaknutih kolutova dijapozitiva, skrivena duboko pod zemljom.</value>
+      <value>Knjižnica prepuna netaknutih koluta slajdova, skrivena duboko pod zemljom.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveThere is a container marked with one of the vault seals, but its contents have been destroyed.</key>
@@ -11833,15 +11833,15 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that shows the origin of the Stranger and its inhabitants.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji pokazuje porijeklo Stranca i njegovih stanovnika.</value>
+      <value>Pronašao sam kolut s slajdovima koji pokazuje porijeklo Stranca i njegovih stanovnika.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveIntact slides reveal the sacrifice that was made to build the Stranger.</key>
-      <value>Netaknuti slajdovi otkrivaju žrtvu koja je podnesena da bi se izgradio Stranac.</value>
+      <value>Netaknuti slajdovi otkrivaju žrtvu koja je podnesena kako bi se izgradio Stranac.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that appears to be some sort of error report. It shows one of the Stranger's inhabitants jumping off a raft during a transition between areas and falling below the world.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji izgleda kao neka vrsta izvješća o pogrešci. Prikazuje jednog od stanovnika Stranca kako skače sa splava tijekom prijelaza između dva područja i pada ispod svijeta.</value>
+      <value>Pronašao sam kolut s slajdovima koji izgleda kao neka vrsta izvješća o grešci. Prikazuje jednog od stanovnika Stranca kako iskače sa splava tijekom prijelaza između dva područja i pada ispod svijeta.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Starlit Cove</key>
@@ -11861,7 +11861,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Starlit CoveThe well at the bottom of the village is guarded by a statue that activates an alarm bell when it sees me.</key>
-      <value>Bunar na dnu sela čuva kip, koji aktivira zvono za uzbunu kada me vidi.</value>
+      <value>Kip nadzire ulaz u bunar koji se nalazi na dnu sela. Taj kip aktivira zvono za uzbunu kada me vidi.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Starlit CoveI found the remains of a burned-out building on the outskirts of the village.</key>
@@ -11869,7 +11869,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Starlit CoveI reached the tower's upper floors by projecting a path to a second entrance at the back of the tower.</key>
-      <value>Došao sam do gornjih katova tornja projicirajući put do drugog ulaza sa stražnje strane tornja.</value>
+      <value>Došao sam do gornjih katova tornja, tako što sam projicirao put do sporednog ulaza sa stražnje strane tornja.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Secret Well</key>
@@ -11877,15 +11877,15 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveThe reel I found in the slide burning room shows a container marked with a glowing symbol being handed to a shadowy figure. The lights are extinguished, and the figure carries the container down into a dark well.</key>
-      <value>Kolut koji sam pronašao u sobi za spaljivanje dijapozitiva prikazuje spremnik označen svjetlećim simbolom koji se daje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik u mračni bunar.</value>
+      <value>Kolut koji sam pronašao u sobi za spaljivanje slajdova prikazuje spremnik označen svjetlećim simbolom koji se daje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik u dubinu mračnog bunara.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that shows the Stranger's inhabitants analyzing an anomaly that closely resembles the Nomai symbol for the Eye of the universe.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji prikazuje stanovnike Stranca kako analiziraju anomaliju koja vrlo sliči Nomaijskom simbolu za Oko Svemira.</value>
+      <value>Pronašao sam kolut slajdova koji prikazuje stanovnike Stranca kako analiziraju anomaliju koja izgleda slično Nomaijskom simbolu za Oko Svemira.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that shows the Stranger's inhabitants analyzing the Eye of the universe.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji prikazuje stanovnike Stranca kako analiziraju Oko Svemira.</value>
+      <value>Pronašao sam kolut slajdova koji prikazuje stanovnike Stranca kako analiziraju Oko Svemira.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveIntact slides reveal the construction and launch of a spacecraft designed to block the Eye's signal.</key>
@@ -11893,11 +11893,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that shows two artifacts being lit near a green fire. The first artifact lights after its bearer falls asleep, and the second artifact lights after its bearer dies.</key>
-      <value>pronašao sam kolut s dijapozitivima koji prikazuje dva artefakta kako se pale u blizini zelene vatre. Prvi artefakt svijetli nakon što njegov nositelj zaspi, a drugi artefakt svijetli nakon što njegov nositelj umre.</value>
+      <value>Pronašao sam kolut slajdova koji prikazuje dva artefakta kako se pale u blizini zelene vatre. Prvi artefakt svijetli nakon što njegov nositelj zaspi, a drugi artefakt svijetli nakon što njegov nositelj umre.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that appears to be some sort of error report. It shows an alarm bell failing to wake up one of the Stranger's inhabitants.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji izgleda kao neka vrsta izvješća o pogrešci. Prikazuje zvono za uzbunu koje ne uspijeva probuditi jednog od stanovnika Stranca.</value>
+      <value>Pronašao sam kolut slajdova koji izgleda kao neka vrsta izvješća o grešci. Prikazuje zvono za uzbunu koje ne uspijeva probuditi jednog od stanovnika Stranca.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Endless Canyon</key>
@@ -11905,11 +11905,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Endless CanyonI rode a raft through the bottom of a massive canyon. It looks like there are buildings set into the cliff face high above.</key>
-      <value>Vozio sam se splavom kroz dno ogromnog kanjona. Čini se kao da su zgrade sagrađene na litici visoko iznad.</value>
+      <value>Vozio sam se splavom kroz dno ogromnog kanjona. Čini se kao da postoje zgrade sagrađene na litici, visoko iznad rijeke.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Endless CanyonA massive canyon that stretches into the distance. A candlelit lodge is built into the far cliff face.</key>
-      <value>Masivni kanjon koji se proteže u daljinu. Koliba osvijetljena svijećama ugrađena je u udaljenu stijenu.</value>
+      <value>Masivni kanjon koji se proteže u daljinu. Koliba osvijetljena svijećama ugrađena je u udaljenu stijenu litice.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Endless CanyonI found a mural of a large tree on the bottom floor of the lodge.</key>
@@ -11921,11 +11921,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveThe reel I found in the slide burning room shows a container marked with a glowing symbol being handed to a shadowy figure. The lights are extinguished, and the figure carries the container into a secret passage behind a mural of a large tree.</key>
-      <value>Kolut koji sam pronašao u sobi za spaljivanje dijapozitiva prikazuje spremnik označen svjetlećim simbolom koji se daje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik kroz tajni prolaz iza murala velikog stabla.</value>
+      <value>Kolut koji sam pronašao u sobi za spaljivanje slajdova prikazuje spremnik označen svjetlećim simbolom, koji se daje sjenovitoj figuri. Svjetla se gase, a figura nosi spremnik kroz tajni prolaz iza murala velikog stabla.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that shows the Stranger's inhabitants congregating around a strange green fire.</key>
-      <value>Pronašao sam kolut s dijapozitivima koji prikazuje stanovnike Stranca kako se okupljaju oko čudne zelene vatre.</value>
+      <value>Pronašao sam kolut slajdova koji prikazuje stanovnike Stranca kako se okupljaju oko čudne zelene vatre.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveIntact slides reveal the creation of a simulated reality modeled after their home moon.</key>
@@ -11933,7 +11933,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that appears to be some sort of error report. It shows one of the Stranger's inhabitants dropping their artifact on the ground and walking beyond its projection radius.</key>
-      <value>pronašao sam kolut s dijapozitivima koji izgleda kao neka vrsta izvješća o pogrešci. Prikazuje jednog od stanovnika Stranca kako ispušta svoj artefakt na tlo i hoda izvan radijusa projekcije.</value>
+      <value>Pronašao sam kolut slajdova koji izgleda kao neka vrsta izvješća o grešci. Prikazuje jednog od stanovnika Stranca kako ispušta svoj artefakt na tlo i hoda izvan radijusa projekcije.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Chert’s Camp</key>
