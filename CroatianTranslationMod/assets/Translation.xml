@@ -2153,7 +2153,7 @@
   </entry>
   <entry>
     <key>FoundSomething6aAnyway, if you ever want to visit Ol’ Spacey, fastest way is to jump into your ship and use your solar system map to lock on to the satellite, same as you would any astral body.</key>
-    <value>U svakom slučaju, ako ikad poželite posjetiti Starog Satelitka, najbrži način je da uskočiš u svoj brod, upotrijebiš svoju kartu solarnog sustava i zaključaš se na satelit, kao što bi i bilo koje astralno tijelo.</value>
+    <value>U svakom slučaju, ako ikad poželiš posjetiti Starog Satelitka, najbrži način je da uskočiš u svoj brod, upotrijebiš svoju kartu solarnog sustava i označiš satelit, kao što bi i bilo koje astralno tijelo.</value>
   </entry>
   <entry>
     <key>FoundSomething6bI mean, the satellite’s not &lt;i&gt;super&lt;/i&gt; old, but it’s hardly brand-new. “Ol’” is more a term of affection. ...You’re being very literal-minded about this.</key>
@@ -2577,7 +2577,7 @@
   </entry>
   <entry>
     <key>RecordingYou know, I wouldn’t mind being a satellite. It's peaceful out here, among the distant stars and the soft, velvety darkness… Bet it's (yawn) awfully nice for naps, too...</key>
-    <value>Znaš, ne bih imao ništa protiv da budem satelit. Ovdje je mirno, među dalekim zvijezdama i mekom, baršunastom tamom... Kladim se da je (zijevanje) jako lijepo i za odrijemati...</value>
+    <value>Znaš, ne bih imao ništa protiv da budem satelit. Ovdje je mirno, među dalekim zvijezdama i mekom, baršunastom tamom... Kladim se da je (zijeva) jako lijepo i za odrijemati...</value>
   </entry>
   <entry>
     <key>Recording...</key>
@@ -2593,11 +2593,11 @@
   </entry>
   <entry>
     <key>Recording...Huh. Everything looks a-okay, ground control. No dust or scratches on the lens, and no evidence of sparking or violent explosions. Guess that rules out an equipment malfunction, after all.</key>
-    <value>...Huh. Sve izgleda u redu. Nema prašine ili ogrebotina na lećama i nema tragova iskrenja ili jakih eksplozija. Pretpostavljam da to ipak isključuje kvar opreme.</value>
+    <value>...Huh. Sve izgleda u redu. Nema prašine ili ogrebotina na leći i nema tragova iskrenja ili jakih eksplozija. Pretpostavljam da onda ipak nije bila riječ o kvaru opreme.</value>
   </entry>
   <entry>
     <key>RecordingHear that, pal? You’re in great shape. Keep up the good work out here!</key>
-    <value>Čuješ li to, prijatelju? U izvrsnoj si formi. Samo tako nastavi raditi ovdje!</value>
+    <value>Čuješ li to, prijatelju? U izvrsnoj si formi. Samo tako nastavi marljivo raditi ovdje!</value>
   </entry>
   <entry>
     <key>SIGN</key>
@@ -2641,7 +2641,7 @@
   </entry>
   <entry>
     <key>SignIf you’ve enjoyed your time with Outer Wilds, please consider supporting our planned museum expansion.</key>
-    <value>Ako ste uživali u vremenu s Outer Wilds-om, razmislite o podršci našeg planiranog proširenja muzeja.</value>
+    <value>Ako ste uživali u vremenu provedenom s Outer Wilds-om, razmislite o podršci našeg planiranog proširenja muzeja.</value>
   </entry>
   <entry>
     <key>SignOur quest to explore the furthest reaches of our solar system wouldn’t be possible without generous visitors like you! We thank you profusely for your support, and we hope to see you again soon.</key>
@@ -15271,11 +15271,11 @@ UČITAVANJE...???
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>1181</key>
-      <value>Zaključava se na prikazanu metu</value>
+      <value>Odabire prikazanu metu</value>
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>1182</key>
-      <value>Nakon zaključavanja na metu, aktivira potisnike kako bi uskladio vlastito kretanje s onim od mete</value>
+      <value>Nakon odabira mete, aktivira potisnike kako bi uskladio vlastito kretanje s onim od mete</value>
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>1183</key>
@@ -15283,7 +15283,7 @@ UČITAVANJE...???
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>1184</key>
-      <value>Nakon zaključavanja na metu, uključuje Brodski autopilot</value>
+      <value>Nakon odabira mete, uključuje Brodski autopilot</value>
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>1185</key>
