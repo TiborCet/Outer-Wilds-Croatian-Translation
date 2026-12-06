@@ -1101,7 +1101,7 @@
   </entry>
   <entry>
     <key>SelfWrong1I wonder if we have the same memories.</key>
-    <value>Pitam se imamo li mi ista sjećanja.</value>
+    <value>Pitam se imamo li ista sjećanja.</value>
   </entry>
   <entry>
     <key>SelfWrong1I wonder if there being two of us screws anything up.</key>
@@ -1205,15 +1205,15 @@
   </entry>
   <entry>
     <key>Segue1BNor do I. Hasty segue?</key>
-    <value>Ni ja. Brzo?</value>
+    <value>Ni ja. Promjena teme?</value>
   </entry>
   <entry>
     <key>SelfSegue1BHasty segue.</key>
-    <value>Brzo.</value>
+    <value>Promjena teme.</value>
   </entry>
   <entry>
     <key>Segue2AQuickly changing the subject, you know how I - er, &lt;i&gt;we&lt;/i&gt; - jumped into the black hole that opened up at the end of the last time loop?</key>
-    <value>Da nabrzinu promijenim temu, znaš kako sam ja - aaah, &lt;i&gt;mi&lt;/i&gt; - skočili u crnu rupu koja se otvorila na kraju posljednje vremenske petlje?</value>
+    <value>Da brzo promijenim temu... znaš kako sam ja - tojest &lt;i&gt;mi&lt;/i&gt; - skočili u crnu rupu koja se otvorila na kraju posljednje vremenske petlje?</value>
   </entry>
   <entry>
     <key>Segue2AWhat do you think would happen if you don't jump in this time?</key>
@@ -1233,7 +1233,7 @@
   </entry>
   <entry>
     <key>Segue2BSo hey, what do you think happens if you don't jump into the black hole again at the end of this loop?</key>
-    <value>Nego da, što misliš da će se dogoditi ako ponovno ne uskočiš u crnu rupu na kraju ove petlje?</value>
+    <value>Nego da, što misliš da će se dogoditi ako ne uskočiš opet u crnu rupu na kraju ove petlje?</value>
   </entry>
   <entry>
     <key>SelfSegue2BHuh. That's a good question.</key>
@@ -1249,7 +1249,7 @@
   </entry>
   <entry>
     <key>Merge1BI think so, at least. Although here's a question for you — what do you think happens if you don't jump into the black hole again at the end of this loop?</key>
-    <value>Barem ja tako mislim. Iako, evo jedno pitanje za tebe - što misliš da će se dogoditi ako ponovno ne uskočiš u crnu rupu na kraju ove petlje?</value>
+    <value>Barem ja tako mislim. Iako, evo jedno pitanje za tebe - što misliš da će se dogoditi ako ne uskočiš opet u crnu rupu na kraju ove petlje?</value>
   </entry>
   <entry>
     <key>SelfMerge1BHuh. That's a good question.</key>
@@ -1265,7 +1265,7 @@
   </entry>
   <entry>
     <key>MergeHey, what do you think happens if you don't jump into the black hole again at the end of this loop?</key>
-    <value>Hej... što misliš da će se dogoditi ako ponovno ne uskočiš u crnu rupu na kraju ove petlje?</value>
+    <value>Hej... što misliš da će se dogoditi ako ne uskočiš ponovno u crnu rupu na kraju ove petlje?</value>
   </entry>
   <entry>
     <key>SelfMergeHuh. That's a good question.</key>
@@ -1353,7 +1353,7 @@
   </entry>
   <entry>
     <key>PanicRedirect1...Okay. Okay, I'm calm.</key>
-    <value>...Ok. Ok, smiren sam.</value>
+    <value>...U redu. U redu, miran sam.</value>
   </entry>
   <entry>
     <key>Panic2AAAAAAAAAAAAHHH!</key>
@@ -1369,7 +1369,7 @@
   </entry>
   <entry>
     <key>PanicRedirect2AAAAAAAAHHHhhhokay, I'm done screaming, too.</key>
-    <value>AAAAAAAAAAAAAOK, i ja sam gotov s vrištanjem.</value>
+    <value>AAAAAAAAAAAAAHHHH u redu, i ja sam gotov s vrištanjem.</value>
   </entry>
   <entry>
     <key>Panic3AAAAAAAAAAAAAAAHHH! &lt;b&gt;AAAAAAAAAAAAAAAAAAAHHH!&lt;/b&gt;</key>
@@ -2865,7 +2865,7 @@
   </entry>
   <entry>
     <key>SlateScientist5I keep getting killed by ghost matter.</key>
-    <value>Stalno me ubija duhova tvar.</value>
+    <value>Stalno me ubija duhovna tvar.</value>
   </entry>
   <entry>
     <key>SlateScientist5The sun is going to go supernova, by the way.</key>
@@ -10861,7 +10861,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Radio TowerA radio tower designed to receive photos taken by the deep space satellite. There are several photos of the entire solar system hanging on the walls. Hornfels noticed something strange in one of the photos, but concluded equipment malfunction was the only sensible explanation.</key>
-      <value>Radio toranj dizajniran za prijem fotografija snimljenih duboko-svemirskim satelitom. Na zidovima visi nekoliko fotografija cijelog solarnog sustava. Hornfels je primijetio nešto čudno na jednoj od fotografija, ali je zaključio da je kvar opreme jedino razumno objašnjenje.</value>
+      <value>Radio toranj dizajniran za prijem fotografija snimljenih duboko-svemirskim satelitom. Na zidovima visi nekoliko fotografija cijelog solarnog sustava. Hornfels je primijetio nešto neobično na jednoj od fotografija, ali je zaključio da je kvar opreme jedino razumno objašnjenje.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Riebeck’s Camp</key>
@@ -11497,7 +11497,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning RoomA room full of burned slide reels piled next to a strange device.</key>
-      <value>Soba puna izgorjelih koluta slajdova naslaganih pokraj čudnog uređaja.</value>
+      <value>Soba puna izgorjelih koluta slajdova naslaganih pokraj neobičnog uređaja.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Slide Burning RoomI found a hidden slide reel that shows a container marked with a glowing symbol being handed to a shadowy figure. The figure follows a procession of green lights through a forest to a candlelit building, where they carry the container into a secret passage behind a roaring fireplace.</key>
@@ -11549,7 +11549,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Island TowerI found a slide reel that shows the Stranger's inhabitants opening a secret passage in a round room filled with lanterns and murals. The inhabitants are shown filing into three of these rooms throughout the Stranger.</key>
-      <value>Pronašao sam kolut slajdova koji prikazuje stanovnike Stranca. Oni otvaraju tajni prolaz u okrugloj prostoriji punoj lampiona i murala. Stanovnici su prikazani kako ulaze u tri ovakvih soba negdje na Strancu.</value>
+      <value>Pronašao sam kolut slajdova koji prikazuje stanovnike Stranca. Oni otvaraju tajni prolaz u okrugloj prostoriji punoj lampiona i murala. Stanovnici su prikazani kako ulaze u tri ovakvih prostorija negdje na Strancu.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Symbol Room</key>
@@ -11769,11 +11769,11 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultA slide reel from the Cinder Isles showed a glowing symbol and chains appear around a strange vault.</key>
-      <value>Kolut slajdova iz Žarnog Otočja pokazao je svjetleći simbol i lance kako se pojavljuju oko čudnog trezora.</value>
+      <value>Kolut slajdova iz Žarnog Otočja pokazao je svjetleći simbol i lance kako se pojavljuju oko neobičnog trezora.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultA slide reel from the Hidden Gorge showed a glowing symbol and chains appear around a strange vault.</key>
-      <value>Kolut slajdova iz Skrivenog Klanca pokazao je svjetleći simbol i lance kako se pojavljuju oko čudnog trezora.</value>
+      <value>Kolut slajdova iz Skrivenog Klanca pokazao je svjetleći simbol i lance kako se pojavljuju oko neobičnog trezora.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Sealed VaultI met one of the Stranger's inhabitants who was imprisoned within the vault!</key>
@@ -11889,7 +11889,7 @@ UČITAVANJE...???
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveIntact slides reveal the construction and launch of a spacecraft designed to block the Eye's signal.</key>
-      <value>Netaknuti dijapozitivi otkrivaju konstrukciju i lansiranje svemirske letjelice dizajnirane da blokira signal Oka.</value>
+      <value>Netaknuti slajdovi otkrivaju konstrukciju i lansiranje svemirske letjelice dizajnirane da blokira signal Oka.</value>
     </TranslationTableEntry>
     <TranslationTableEntry>
       <key>Forbidden ArchiveI found a slide reel that shows two artifacts being lit near a green fire. The first artifact lights after its bearer falls asleep, and the second artifact lights after its bearer dies.</key>
@@ -14623,7 +14623,7 @@ UČITAVANJE...???
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>957</key>
-      <value>NAĐI STABLO</value>
+      <value>PRONAĐI STABLO</value>
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>958</key>
@@ -14647,7 +14647,7 @@ UČITAVANJE...???
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>963</key>
-      <value>OPASNOST: DUHOVNA TVAR DETEKTIRANA U BLIZINI</value>
+      <value>OPASNOST: DUHOVNA TVAR U BLIZINI</value>
     </TranslationTableEntryUI>
     <TranslationTableEntryUI>
       <key>964</key>
